@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF5C35;
+  --color-primary-foreground: #FFFFFF;
+  --color-success: #22C55E;
+  --color-success-foreground: #FFFFFF;
+  --color-background: #F4F4F5;
+  --color-foreground: #18181B;
+  --color-sidebar: #FFFFFF;
+}
+
+:root {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+@keyframes progress {
+  0% { transform: scaleX(0); }
+  50% { transform: scaleX(0.5); transform-origin: left; }
+  50.1% { transform: scaleX(0.5); transform-origin: right; }
+  100% { transform: scaleX(0); transform-origin: right; }
+}
